@@ -22,7 +22,7 @@ challenge: >
   and localized scheduling.
 
 process: >
-    I designed and implemented 10+ responsive workflows using Vue and TypeScript, creating reusable UI components across the applicant portal. I partnered with product and executive stakeholders on localized calendar and scheduling experiences, and expanded front end testing and documentation.
+    I designed and implemented 10 responsive workflows using Vue and TypeScript, creating reusable UI components across the applicant portal. I partnered with product and executive stakeholders on localized calendar and scheduling experiences, and expanded front end testing and documentation.
 
 outcome: >
     Delivered responsive application workflows and reusable components, with testing and documentation improvements contributing to a 13% reduction in user-facing bugs.

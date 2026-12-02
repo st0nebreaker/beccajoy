@@ -35,7 +35,7 @@ process: >
   I also contribute to research into recommended wellness protocols, working with the team to support clinical review and sign-off before protocols become part of the experience.
 
 outcome: >
-  Designed and implemented interfaces across the mobile app, company website, and chamber software, covering 6+ core product journeys and 10+ features. Simplified in-session navigation and brought greater consistency to the experience, connecting research and product strategy with design and engineering delivery.
+  Designed and implemented interfaces across the mobile app, company website, and chamber software, covering 6 core product journeys and 10+ features. Simplified in-session navigation and brought greater consistency to the experience, connecting research and product strategy with design and engineering delivery.
 
 images:
   - src: /assets/img/work/ve2.png

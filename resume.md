@@ -107,7 +107,7 @@ cover: false
     company="Outdoor Outreach"
     role="Senior Guide + Program Manager"
     period=""
-    bullets="Managed logistics and scheduling for 350+ youth outdoor and stewardship programs while coordinating communications with partners, land agencies, and funders.|Contributed to annual fundraising campaigns raising over $6,000, using Salesforce for donor management, communications, and gift tracking.|Designed onboarding systems and internal tools for a 30+ instructor team to strengthen coordination and program delivery."
+    bullets="Managed logistics and scheduling for over 350 youth outdoor and stewardship programs while coordinating communications with partners, land agencies, and funders.|Contributed to annual fundraising campaigns raising over $6,000, using Salesforce for donor management, communications, and gift tracking.|Designed onboarding systems and internal tools for a 30+ instructor team to strengthen coordination and program delivery."
   %}
 
   {% include resume-entry.html

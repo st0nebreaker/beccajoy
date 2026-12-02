@@ -29,7 +29,7 @@ process: >
   Across a team of 5 people, I managed the roadmap, backlog, project boards, documentation, and Agile processes—scoping initiatives, coordinating delivery, and keeping work aligned with product goals.
 
 outcome: >
-  Led strategy, design, and delivery across 15+ product initiatives. Connected field research with product direction and project execution, turning client needs and conservation goals into actionable plans and user experiences.
+  Led strategy, design, and delivery across 15 product initiatives. Connected field research with product direction and project execution, turning client needs and conservation goals into actionable plans and user experiences.
 
 images:
   - src: /assets/img/work/tf0.png
