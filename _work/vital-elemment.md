@@ -35,7 +35,7 @@ process: >
   I also contribute to research into recommended wellness protocols, working with the team to support clinical review and sign-off before protocols become part of the experience.
 
 outcome: >
-  Designed and implemented interfaces across the mobile app, company website, and chamber software, covering 6 core product journeys and 10 features. Simplified in-session navigation and brought greater consistency to the experience, connecting research and product strategy with design and engineering delivery.
+  Established a more cohesive brand identity and visual language across Vital Element’s ecosystem, creating a more unified experience across the mobile app, website, and chamber software. Designed and implemented 10 features across 3 platforms, supporting 6 core product journeys from wellness discovery and booking through the in-chamber experience. Redesigned the chamber Control Center to consolidate fragmented controls into clearer groups and more consistent interaction patterns. Connected research, product strategy, design, and engineering delivery while coordinating work across 5+ stakeholders.
 
 images:
   - src: /assets/img/work/ve2.png
