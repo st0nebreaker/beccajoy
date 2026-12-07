@@ -40,8 +40,10 @@ outcome: >
 images:
   - src: /assets/img/work/ve7.png
     alt: "Vital Element chamber displaying a panoramic mountain landscape and starry night sky across three walls."
+    caption: "Immersive, multi-wall visuals transform the chamber into a unified restorative environment."
   - src: /assets/img/work/ve8.png
     alt: "Vital Element chamber displaying dynamic blue cloud visuals across three walls with ambient ceiling lighting."
+    caption: "Coordinated visuals and ambient lighting create an atmospheric, immersive session experience."
   - src: /assets/img/work/ve2.png
     alt: "Vital Element mobile home screen with recommended wellness protocols"
     caption: "Protocol discovery and access to saved sessions."
