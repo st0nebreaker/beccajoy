@@ -38,6 +38,10 @@ outcome: >
   Established a cohesive brand identity and visual language across Vital Element’s ecosystem, creating a more unified experience across the mobile app, website, and chamber software. Designed and implemented 10 features across 3 platforms, supporting 6 core product journeys from wellness discovery and booking through the in-chamber experience. Redesigned the chamber Control Center to consolidate fragmented controls into clearer groups and more consistent interaction patterns. Connected research, product strategy, design, and engineering delivery while coordinating work across 5+ stakeholders.
 
 images:
+  - src: /assets/img/work/ve7.png
+    alt: "Vital Element chamber displaying a panoramic mountain landscape and starry night sky across three walls."
+  - src: /assets/img/work/ve8.png
+    alt: "Vital Element chamber displaying dynamic blue cloud visuals across three walls with ambient ceiling lighting."
   - src: /assets/img/work/ve2.png
     alt: "Vital Element mobile home screen with recommended wellness protocols"
     caption: "Protocol discovery and access to saved sessions."
