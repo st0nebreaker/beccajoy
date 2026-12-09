@@ -11,7 +11,7 @@
         Steinbrecher
       </h2>
     </a>
-    {% assign text = Frontend/UX Engineer + Product Manager · Project Manager| default:site.slug %}
+    {% assign text = Frontend/UX Engineer + Product Manager<br>Project Manager| default:site.slug %}
     {% if text %}
       <p class="{% if text.size > 100 %}fine{% endif %}">
         {{ text | markdownify | replace:'<p>','' | replace:'</p>','' }}
