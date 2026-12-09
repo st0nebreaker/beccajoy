@@ -4,7 +4,7 @@ year: 2020
 title: Stir Crazy – Cocktail Discovery App
 summary: >-
   A cocktail discovery app for finding recipes, following mixing instructions, and saving favorite drinks
-role: "Product Designer, UX Engineer + Project Manager"
+role: "Design, UX Engineer + Product Manager"
 organization: "Turing School of Software and Design"
 categories: [design, development, project]
 tools:

@@ -2,7 +2,7 @@
 layout: case-study
 title: TrailFunds – Stewardship Platform
 organization: TrailFunds
-role: Product Designer + Project Manager, Research, strategy, product direction, product design, and project management
+role: Design + Product Manager, Research
 year: 2025–2026
 featured: true
 featured_order: 3
