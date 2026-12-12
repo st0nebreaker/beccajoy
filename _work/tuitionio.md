@@ -6,9 +6,9 @@ featured: true
 featured_order: 2
 summary: >-
   An employee education benefits platform for managing student loan contributions and tuition assistance
-role: "UX Engineer + Project Manager"
+role: "UX Engineer + Product Manager"
 organization: "Blue Ridge Digital / Tuition.io"
-categories: [development, project]
+categories: [development, product]
 tools:
   - React
   - Vue

@@ -6,7 +6,7 @@ summary: >-
   A cycle-tracking app bringing daily temperature logs, calendar history, and visual reports together
 role: "Design, UX Engineer + Product Manager"
 organization: "Turing School of Software and Design"
-categories: [design, development, project]
+categories: [design, development, product]
 tools:
   - Figma
   - React

@@ -26,7 +26,7 @@ layout: base
 
 <nav class="work-filter-bar" aria-label="Filter case studies by role">
   <a href="{{ '/work/' | relative_url }}" data-filter="all">All</a>
-  <a href="{{ '/work/' | relative_url }}?filter=project" data-filter="project">Product Management</a>
+  <a href="{{ '/work/' | relative_url }}?filter=product" data-filter="product">Product Management</a>
   <a href="{{ '/work/' | relative_url }}?filter=development" data-filter="development">UX Engineering</a>
   <a href="{{ '/work/' | relative_url }}?filter=design" data-filter="design">Design</a>
 </nav>
@@ -45,7 +45,7 @@ layout: base
     if (!grid) return;
 
     var filter = new URLSearchParams(window.location.search).get('filter') || 'all';
-    if (!['all', 'design', 'development', 'project'].includes(filter)) filter = 'all';
+    if (!['all', 'design', 'development', 'product'].includes(filter)) filter = 'all';
 
     document.querySelectorAll('.work-filter-bar a[data-filter]').forEach(function (link) {
       var active = link.dataset.filter === filter;

@@ -2,7 +2,7 @@
 layout: case-study
 title: Vital Element – Wellness App, Website + Chamber OS
 organization: Vital Element
-role: Design Engineer + Project Manager, Research, strategy, product direction, product design, and engineering implementation
+role: Design Engineer + Product Manager
 year: 2026–present
 featured: true
 featured_order: 1
@@ -10,7 +10,7 @@ thumbnail: /assets/img/work/ve1.png
 image_motion: landscape
 summary: >
   Design and implementation across Vital Element’s mobile app, website, and chamber software, connecting wellness discovery and session booking with a personalized in-chamber experience.
-categories: [design, development, project]
+categories: [design, development, product]
 tools:
   - Figma
   - Product roadmaps

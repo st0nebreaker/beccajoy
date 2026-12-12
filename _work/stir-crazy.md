@@ -6,7 +6,7 @@ summary: >-
   A cocktail discovery app for finding recipes, following mixing instructions, and saving favorite drinks
 role: "Design, UX Engineer + Product Manager"
 organization: "Turing School of Software and Design"
-categories: [design, development, project]
+categories: [design, development, product]
 tools:
   - React
   - React Hooks

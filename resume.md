@@ -18,7 +18,7 @@ cover: false
 
 {% include resume-entry.html
    company="Vital Element"
-   role="Design Engineer + Project Manager"
+   role="Design Engineer + Product Manager"
    period="Dec 2025 – Present"
    open=true
    bullets="Build frontend prototypes and production interfaces in React/TypeScript, using reusable components, interaction states, and responsive layouts for 10 features. |Simplify complex chamber controls through information architecture and consistent interface patterns. |Apply agent-based workflows across discovery, research, design exploration, prototyping, and development. |Lead project planning and delivery with product and engineering, refining requirements, task definitions, feature priorities, and scope."
