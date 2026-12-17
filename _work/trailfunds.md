@@ -50,4 +50,7 @@ images:
   - src: /assets/img/work/tf7.png
     alt: "TrailFunds project management board showing project tasks and progress"
     caption: "A project board for organizing work, tracking progress, and coordinating delivery."
+  - src: /assets/img/work/tf8.png
+    alt: "Product task ticket template showing fields for status, assignees, dates, priority, user stories, acceptance criteria, Fibonacci story-point estimation, and progress notes"
+    caption: "A standardized ticket template for documenting user stories, acceptance criteria, story-point estimates, and progress updates to support task tracking and delivery visibility across the team."
 ---
