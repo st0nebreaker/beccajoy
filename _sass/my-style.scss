@@ -456,12 +456,21 @@ a {
 
 .featured-work-heading::after {
   content: '';
-  display: block;
+  display: inline-block;
   flex: none;
   width: 0.4em;
   height: 0.4em;
-  border-radius: 50%;
-  background: #000;
+  background: #C4923B;
+  clip-path: polygon(
+    50% 0%,
+    60% 40%,
+    100% 50%,
+    60% 60%,
+    50% 100%,
+    40% 60%,
+    0% 50%,
+    40% 40%
+  );
 }
 
 // ── Resume Components ────────────────────────────────────────
